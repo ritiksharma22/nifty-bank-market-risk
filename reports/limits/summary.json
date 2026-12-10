@@ -1,0 +1,32 @@
+{
+  "method": "garch_t",
+  "conf": 0.99,
+  "calibration": {
+    "k": 1.15,
+    "exceptions_at_k": 19,
+    "target": 19,
+    "exceptions_at_1": 31,
+    "n_days": 1976
+  },
+  "limit_rule": {
+    "percentile": 90,
+    "round_step": 0.0025,
+    "warn_level": 0.8
+  },
+  "limit_simple": 0.0575,
+  "share_backtest_days_above_limit": 0.08755060728744939,
+  "share_backtest_days_above_warning": 0.1771255060728745,
+  "forecast_for_day_after": "2026-12-09",
+  "current_var_log": 0.02808100007455733,
+  "current_es_log": 0.0349655285266688,
+  "current_calibrated_var_log": 0.03229315008574093,
+  "current_calibrated_var_simple": 0.031777294097183884,
+  "es_to_var_ratio": 1.2451667830145825,
+  "es_at_limit_simple": 0.0715970900233385,
+  "utilisation": 0.5526485929945023,
+  "status": "OK",
+  "label": "Risk-management input, not investment advice.",
+  "generated_utc": "2026-12-10T12:38:56+00:00",
+  "data_status": "real NSE data, not simulated",
+  "recommendation_fallback": true
+}

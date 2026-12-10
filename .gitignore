@@ -1,0 +1,22 @@
+# Raw and derived market data are never committed (see README, "Data sources and terms")
+data/raw/
+data/*.csv
+data/*.db
+data/*.duckdb
+__pycache__/
+.pytest_cache/
+
+# Local environment and OS clutter
+.venv/
+.DS_Store
+.vscode/
+# Fallback/auxiliary build files
+reports/project_handbook_pandoc.*
+reports/project_handbook.html
+reports/memo/*.aux
+reports/memo/*.log
+*.aux
+*.log
+*.toc
+*.out
+reports/**/*.csv

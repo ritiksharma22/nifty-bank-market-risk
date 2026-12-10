@@ -1,0 +1,12 @@
+# Phase 1 pins: versions verified in the build environment (Python 3.13).
+pandas==3.0.5
+numpy==2.5.3
+openpyxl==3.1.5
+tabulate==0.10.0
+pytest==9.1.1
+scipy==1.18.1
+matplotlib==3.11.2
+# Not installed in the build environment, so not used: statsmodels, arch (GARCH and Markov switching are
+# implemented in src/risk1 with scipy and validated on simulated data), plotly. 
+streamlit  # dashboard only; version not pinned because it could not be installed and tested here
+# DuckDB is optional: without it the data layer uses SQLite (stdlib).

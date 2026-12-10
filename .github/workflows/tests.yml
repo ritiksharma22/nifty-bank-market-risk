@@ -1,0 +1,14 @@
+# Runs the unit tests on every push and pull request. Raw data and the database are not in the repository,
+# so tests that need them are skipped automatically; everything else (maths, models, backtest logic) runs.
+name: tests
+on: [push, pull_request]
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
